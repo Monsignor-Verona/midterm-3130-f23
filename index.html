@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Booklett — Cozy Independent Bookstore</title>
+
+  
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <a class="logo" href="#" aria-label="Booklett home">
+        <svg width="36" height="36" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 3h10v2H6v14h12v2H4z"></path></svg>
+        
+        <span class="logo-text">Booklett</span>
+      </a>
+        <button class="mobile-menu-btn" aria-label="Toggle menu" style="display: none;">☰</button>
+
+      <nav class="main-nav" role="navigation" aria-label="Main navigation">
+        <ul>
+          <li><a href="#" class="active">Home</a></li>
+          <li><a href="#categories">Categories</a></li>
+          <li><a href="#new-arrivals">New Arrivals</a></li>
+          <li><a href="#events">Events</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn" aria-label="Favorites">♥</button>
+        <button class="btn btn-primary" id="shop-online">Shop Online</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-left">
+          <h1 class="hero-title">Discover cozy reads<br><span class="muted">from your neighbourhood independent bookstore</span></h1>
+
+          <p class="hero-sub">Curated picks, community events, and friendly recommendations — pick up something new to love.</p>
+
+          <div class="hero-cta">
+            <a href="#new-arrivals" class="btn btn-ghost">More Info</a>
+            <a href="#shop" class="btn btn-primary">Buy Now</a>
+          </div>
+
+          <form class="search" role="search" aria-label="Search books">
+            <label for="search" class="sr-only">Search books</label>
+            <input id="search" name="search" type="search" placeholder="Search book title, author, or ISBN" />
+            <button type="submit" aria-label="Search">Search</button>
+          </form>
+        </div>
+
+        <div class="hero-right" aria-hidden="true">
+          <!-- Use your uploaded Figma image here as hero illustration -->
+          <img src="frame-hero.png" alt="Reader holding a book and featured book cover" class="hero-image">
+        </div>
+      </div>
+    </section>
+
+    <!-- CATEGORIES -->
+    <section id="categories" class="section categories">
+      <div class="container">
+        <h2 class="section-title">Shop by Category</h2>
+        <div class="category-list" role="list">
+          <div class="category" role="listitem">
+            <div class="cat-icon">📚</div>
+            <div class="cat-info"><strong>Fiction</strong><span class="muted">115 items</span></div>
+          </div>
+          <div class="category" role="listitem">
+            <div class="cat-icon">🧭</div>
+            <div class="cat-info"><strong>Non-Fiction</strong><span class="muted">302 items</span></div>
+          </div>
+          <div class="category" role="listitem">
+            <div class="cat-icon">📜</div>
+            <div class="cat-info"><strong>History</strong><span class="muted">552 items</span></div>
+          </div>
+          <div class="category" role="listitem">
+            <div class="cat-icon">✍️</div>
+            <div class="cat-info"><strong>Poetry</strong><span class="muted">1000 items</span></div>
+          </div>
+          <div class="category" role="listitem">
+            <div class="cat-icon">🔭</div>
+            <div class="cat-info"><strong>Sci-Fi</strong><span class="muted">140 items</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- NEW ARRIVALS / FEATURED -->
+    <section id="new-arrivals" class="section featured">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title">New Arrivals</h2>
+          <div class="slider-controls" aria-hidden="true">
+            <button class="icon-btn">←</button>
+            <button class="icon-btn">→</button>
+          </div>
+        </div>
+
+        <div class="book-grid" aria-live="polite">
+          <!-- Book Card 1 -->
+          <article class="book-card">
+            <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?q=80&w=600&auto=format&fit=crop&ixlib=rb-4.0.3&s=abcd" alt="In the Garden of the Fugitives book cover">
+            <div class="book-meta">
+              <h3 class="book-title">In the Garden of the Fugitives</h3>
+              <p class="book-author">Ceridwen Dovey</p>
+              <div class="book-actions">
+                <span class="price">$19.99</span>
+                <a class="btn btn-sm" href="#shop">Buy</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Book Card 2 -->
+          <article class="book-card">
+            <img src="https://images.unsplash.com/photo-1528207776546-365bb710ee93?q=80&w=600&auto=format&fit=crop&ixlib=rb-4.0.3&s=cdef" alt="The Illness Lesson book cover">
+            <div class="book-meta">
+              <h3 class="book-title">The Illness Lesson</h3>
+              <p class="book-author">Clare Beams</p>
+              <div class="book-actions">
+                <span class="price">$16.50</span>
+                <a class="btn btn-sm" href="#shop">Buy</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Book Card 3 -->
+          <article class="book-card">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?q=80&w=600&auto=format&fit=crop&ixlib=rb-4.0.3&s=ef12" alt="The Corpse Flower book cover">
+            <div class="book-meta">
+              <h3 class="book-title">The Corpse Flower</h3>
+              <p class="book-author">Anne Mette Hancock</p>
+              <div class="book-actions">
+                <span class="price">$14.00</span>
+                <a class="btn btn-sm" href="#shop">Buy</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Book Card 4 -->
+          <article class="book-card">
+            <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?q=80&w=600&auto=format&fit=crop&ixlib=rb-4.0.3&s=34ab" alt="Blue is a Darkness book cover">
+            <div class="book-meta">
+              <h3 class="book-title">Blue Is a Darkness</h3>
+              <p class="book-author">Sarah MacArthur</p>
+              <div class="book-actions">
+                <span class="price">$22.00</span>
+                <a class="btn btn-sm" href="#shop">Buy</a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT / TESTIMONIALS -->
+    <section id="events" class="section about">
+      <div class="container about-grid">
+        <div class="about-text">
+          <h2 class="section-title">About the Bookstore</h2>
+          <p>Booklett began as a neighbourhood shop with shelves curated by locals. We host weekly author readings, children's story hour, and a monthly book swap. Our staff love recommending the right read for every mood.</p>
+
+          <ul class="feature-list">
+            <li>Curated personal recommendations</li>
+            <li>Community events & readings</li>
+            <li>Buy online & local pickup</li>
+          </ul>
+
+          <div class="cta-row">
+            <a href="#visit" class="btn btn-primary">Visit Us</a>
+            <a href="#shop" class="btn btn-ghost">Shop Online</a>
+          </div>
+        </div>
+
+        <aside class="testimonials" aria-label="Customer testimonials">
+          <h3>What customers say</h3>
+
+          <blockquote class="testimonial">
+            <p>"A cozy corner of the city — always helpful staff and a great event calendar."</p>
+            <cite>— Maya R.</cite>
+          </blockquote>
+
+          <blockquote class="testimonial">
+            <p>"I found my favourite novel here after the staff recommended it. Five stars!"</p>
+            <cite>— Tom W.</cite>
+          </blockquote>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer id="contact" class="site-footer" role="contentinfo">
+    <div class="container footer-grid">
+      <div class="footer-about">
+        <h4>Booklett</h4>
+        <p>123 Elm Street, Anytown — Open Tues–Sun, 10am–6pm</p>
+        <p><a href="mailto:hello@booklett.example">hello@booklett.example</a> · <a href="#">(555) 555-5555</a></p>
+      </div>
+
+      <div class="footer-links">
+        <h5>Quick links</h5>
+        <ul>
+          <li><a href="#">Events</a></li>
+          <li><a href="#">Gift cards</a></li>
+          <li><a href="#">Press</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-social">
+        <h5>Follow</h5>
+        <div class="socials">
+          <a href="#" aria-label="Follow on Instagram">IG</a>
+          <a href="#" aria-label="Follow on Facebook">FB</a>
+          <a href="#" aria-label="Follow on X">X</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <small>© <span id="year"></span> Booklett — independent bookstore</small>
+    </div>
+  </footer>
+<script>
+  // Dynamic year
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // Header scroll effect
+  window.addEventListener('scroll', () => {
+    const header = document.querySelector('.site-header');
+    if (window.scrollY > 100) {
+      header.classList.add('scrolled');
+    } else {
+      header.classList.remove('scrolled');
+    }
+  });
+
+  // Add pulse animation to primary CTA button
+  const primaryCTA = document.querySelector('.hero-cta .btn-primary');
+  if (primaryCTA) {
+    primaryCTA.classList.add('pulse');
+  }
+
+  // Simple book slider functionality
+  const sliderControls = document.querySelectorAll('.slider-controls .icon-btn');
+  const bookGrid = document.querySelector('.book-grid');
+  
+  if (sliderControls.length && bookGrid) {
+    sliderControls[0].addEventListener('click', () => {
+      bookGrid.scrollBy({ left: -300, behavior: 'smooth' });
+    });
+    
+    sliderControls[1].addEventListener('click', () => {
+      bookGrid.scrollBy({ left: 300, behavior: 'smooth' });
+    });
+  }
+
+  // Add loading state to images
+  document.addEventListener('DOMContentLoaded', () => {
+    const images = document.querySelectorAll('img');
+    images.forEach(img => {
+      img.addEventListener('load', function() {
+        this.style.opacity = '1';
+      });
+      img.style.opacity = '0';
+      img.style.transition = 'opacity 0.3s ease';
+    });
+  });
+
+  // Enhanced search interaction
+  const searchForm = document.querySelector('.search');
+  if (searchForm) {
+    const searchInput = searchForm.querySelector('input');
+    searchInput.addEventListener('focus', () => {
+      searchForm.style.transform = 'scale(1.02)';
+    });
+    searchInput.addEventListener('blur', () => {
+      searchForm.style.transform = 'scale(1)';
+    });
+  }
+
+  // Add click effects to buttons
+  document.addEventListener('click', (e) => {
+    if (e.target.matches('.btn, .icon-btn')) {
+      e.target.style.transform = 'scale(0.95)';
+      setTimeout(() => {
+        e.target.style.transform = '';
+      }, 150);
+    }
+  });
+
+  // Simple intersection observer for fade-in animations
+  const observerOptions = {
+    threshold: 0.1,
+    rootMargin: '0px 0px -50px 0px'
+  };
+
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.style.opacity = '1';
+        entry.target.style.transform = 'translateY(0)';
+      }
+    });
+  }, observerOptions);
+
+  // Observe elements for scroll animations
+  document.querySelectorAll('.book-card, .testimonial, .section-title').forEach(el => {
+    el.style.opacity = '0';
+    el.style.transform = 'translateY(20px)';
+    el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+    observer.observe(el);
+  });
+</script>
+</body>
+</html>
